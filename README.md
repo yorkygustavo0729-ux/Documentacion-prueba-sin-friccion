@@ -265,15 +265,6 @@ Error = |(2.6683 - 3.269)/3.269| × 100 = 18.38%
 3. Calibración automática de sensores
 4. Almacenamiento en SD de datos brutos
 
-## 📁 Estructura del Proyecto
-
-```
-plano-inclinado-mrua/
-├── 📄 plano_inclinado.ino    # Código Arduino principal
-├── 📊 datos_experimentales/  # Resultados de pruebas
-├── 📐 calibracion/          # Scripts de calibración
-└── 📈 analisis/             # Análisis de datos en Python
-```
 
 ## 🚀 Instrucciones de Uso
 
